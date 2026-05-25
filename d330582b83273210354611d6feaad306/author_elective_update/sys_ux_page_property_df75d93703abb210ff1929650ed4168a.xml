@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>Location to display the ribbon</description>
+        <name>ribbonLocation</name>
+        <page display_value="">9775d93737abb21054ef7866ed0f6aa1</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 14:31:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>df75d93703abb210ff1929650ed4168a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonLocation</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_update_name>sys_ux_page_property_df75d93703abb210ff1929650ed4168a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 14:31:39</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1464028_brunno.9775d93737abb21054ef7866ed0f6aa1.root.ribbonLocation</unique_name>
+        <value>sidebar</value>
+    </sys_ux_page_property>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Brunno">d330582b83273210354611d6feaad306</application>
+        <file_path/>
+        <instance_id>499ed964eb59e658cbdefceacad0cd7c</instance_id>
+        <instance_name>dev340222</instance_name>
+        <name>sys_ux_page_property_df75d93703abb210ff1929650ed4168a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>Location to display the ribbon</description><name>ribbonLocation</name><page display_value="">9775d93737abb21054ef7866ed0f6aa1</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-17 14:31:39</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>df75d93703abb210ff1929650ed4168a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ribbonLocation</sys_name><sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package><sys_policy/><sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope><sys_update_name>sys_ux_page_property_df75d93703abb210ff1929650ed4168a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-17 14:31:39</sys_updated_on><type>string</type><unique_name>x_1464028_brunno.9775d93737abb21054ef7866ed0f6aa1.root.ribbonLocation</unique_name><value>sidebar</value></sys_ux_page_property></record_update>]]></payload>
+        <payload_hash>-1934161679</payload_hash>
+        <record_name>ribbonLocation</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-06 12:18:12</sys_created_on>
+        <sys_id>3fb6770683800310354611d6feaad32a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d62baa40a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-06 12:18:12</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>fbb6770662800310ab9ebe5e1917892a</update_guid>
+        <update_guid_history>fbb6770662800310ab9ebe5e1917892a:-1934161679</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-06 12:18:12</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>24e624ebf144468b8a954d349c83fae1</sys_id>
+        <sys_metadata>df75d93703abb210ff1929650ed4168a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonLocation</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_scope_delete display_value="">2096da1b0564415cb79e60b6f1c0ac04</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_df75d93703abb210ff1929650ed4168a</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_df75d93703abb210ff1929650ed4168a">3fb6770683800310354611d6feaad32a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-06 12:18:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>A default view for Brunno generated</description>
+        <name>view</name>
+        <page display_value="">1a677b4606800310e3ee2fee19aa77fe</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-06 12:21:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>56677b46e18003100cf20bb2aa8944eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>view</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_update_name>sys_ux_page_property_56677b46e18003100cf20bb2aa8944eb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-06 12:21:07</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1464028_brunno.1a677b4606800310e3ee2fee19aa77fe.root.view</unique_name>
+        <value>workspace-brunno-1</value>
+    </sys_ux_page_property>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Brunno">d330582b83273210354611d6feaad306</application>
+        <file_path/>
+        <instance_id>499ed964eb59e658cbdefceacad0cd7c</instance_id>
+        <instance_name>dev340222</instance_name>
+        <name>sys_ux_page_property_56677b46e18003100cf20bb2aa8944eb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>A default view for Brunno generated</description><name>view</name><page display_value="">1a677b4606800310e3ee2fee19aa77fe</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-06 12:21:07</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>56677b46e18003100cf20bb2aa8944eb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>view</sys_name><sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package><sys_policy/><sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope><sys_update_name>sys_ux_page_property_56677b46e18003100cf20bb2aa8944eb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-06 12:21:07</sys_updated_on><type>string</type><unique_name>x_1464028_brunno.1a677b4606800310e3ee2fee19aa77fe.root.view</unique_name><value>workspace-brunno-1</value></sys_ux_page_property></record_update>]]></payload>
+        <payload_hash>-1446926159</payload_hash>
+        <record_name>view</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-06 14:20:14</sys_created_on>
+        <sys_id>e7a2101e83440310354611d6feaad319</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d632a600c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-06 14:20:14</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>a7a2101eb2440310d03427c3cec32d19</update_guid>
+        <update_guid_history>a7a2101eb2440310d03427c3cec32d19:-1446926159</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-06 14:20:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>0a90e71ab1e240ac82ec19b4ae79fcc4</sys_id>
+        <sys_metadata>56677b46e18003100cf20bb2aa8944eb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>view</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_scope_delete display_value="">2096da1b0564415cb79e60b6f1c0ac04</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_56677b46e18003100cf20bb2aa8944eb</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_56677b46e18003100cf20bb2aa8944eb">e7a2101e83440310354611d6feaad319</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-06 14:20:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
