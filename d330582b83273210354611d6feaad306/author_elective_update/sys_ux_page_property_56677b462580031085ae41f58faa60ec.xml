@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>Tabs Configuration</description>
+        <name>chrome_tab</name>
+        <page display_value="Brunno">1a677b4606800310e3ee2fee19aa77fe</page>
+        <required_translations>[ {
+  "message" : "New recruit_candidate",
+  "comment" : ""
+}, {
+  "message" : "New versionamento",
+  "comment" : ""
+} ]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-06 12:21:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>56677b462580031085ae41f58faa60ec</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>chrome_tab</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_update_name>sys_ux_page_property_56677b462580031085ae41f58faa60ec</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-06 12:21:10</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_1464028_brunno.1a677b4606800310e3ee2fee19aa77fe.root.global.chrome_tab</unique_name>
+        <value>{"contextual":["record"],"newTabMenu":[{"label":{"translatable":true,"message":"New recruit_candidate"},"routeInfo":{"route":"record","fields":{"table":"x_1464028_brunno_recruit_candidate","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1464028_brunno_recruit_candidate","canCreate":true}}},{"label":{"translatable":true,"message":"New versionamento"},"routeInfo":{"route":"record","fields":{"table":"x_1464028_brunno_versionamento","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1464028_brunno_versionamento","canCreate":true}}}],"maxMainTabLimit":10,"maxTotalSubTabLimit":30}</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="DELETE" query="documentkey=56677b462580031085ae41f58faa60ec"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Brunno">d330582b83273210354611d6feaad306</application>
+        <file_path/>
+        <instance_id>499ed964eb59e658cbdefceacad0cd7c</instance_id>
+        <instance_name>dev340222</instance_name>
+        <name>sys_ux_page_property_56677b462580031085ae41f58faa60ec</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>Tabs Configuration</description><name>chrome_tab</name><page display_value="Brunno">1a677b4606800310e3ee2fee19aa77fe</page><required_translations>[ {
+  "message" : "New recruit_candidate",
+  "comment" : ""
+}, {
+  "message" : "New versionamento",
+  "comment" : ""
+} ]</required_translations><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-06 12:21:07</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>56677b462580031085ae41f58faa60ec</sys_id><sys_mod_count>1</sys_mod_count><sys_name>chrome_tab</sys_name><sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package><sys_policy/><sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope><sys_update_name>sys_ux_page_property_56677b462580031085ae41f58faa60ec</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-06 12:21:10</sys_updated_on><type>json</type><unique_name>x_1464028_brunno.1a677b4606800310e3ee2fee19aa77fe.root.global.chrome_tab</unique_name><value>{"contextual":["record"],"newTabMenu":[{"label":{"translatable":true,"message":"New recruit_candidate"},"routeInfo":{"route":"record","fields":{"table":"x_1464028_brunno_recruit_candidate","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1464028_brunno_recruit_candidate","canCreate":true}}},{"label":{"translatable":true,"message":"New versionamento"},"routeInfo":{"route":"record","fields":{"table":"x_1464028_brunno_versionamento","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1464028_brunno_versionamento","canCreate":true}}}],"maxMainTabLimit":10,"maxTotalSubTabLimit":30}</value></sys_ux_page_property><sys_translated_text action="delete_multiple" query="documentkey=56677b462580031085ae41f58faa60ec"/></record_update>]]></payload>
+        <payload_hash>1923896918</payload_hash>
+        <record_name>chrome_tab</record_name>
+        <reverted_from/>
+        <source>5730582b83273210354611d6feaad30f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-06 12:21:10</sys_created_on>
+        <sys_id>d7673f4683800310354611d6feaad38b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d62bd5c880000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-06 12:21:10</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>d7673f4654800310ed2e29664878648a</update_guid>
+        <update_guid_history>d7673f4654800310ed2e29664878648a:1923896918,5f673f46068003101d80525da7812087:1188291015</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-06 14:20:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>2732ef27d0334664a776f53524e52904</sys_id>
+        <sys_metadata>56677b462580031085ae41f58faa60ec</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_tab</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_scope_delete display_value="">2096da1b0564415cb79e60b6f1c0ac04</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_56677b462580031085ae41f58faa60ec</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_56677b462580031085ae41f58faa60ec">d7673f4683800310354611d6feaad38b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-06 14:20:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

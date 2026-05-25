@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability">
+    <sys_ux_applicability action="DELETE">
+        <active>true</active>
+        <api_name>x_1464028_brunno.Audience for app versionamento</api_name>
+        <description/>
+        <name>Audience for app versionamento</name>
+        <role_names/>
+        <roles>1330582b83273210354611d6feaad34e,1b30582b83273210354611d6feaad35d</roles>
+        <sys_class_name>sys_ux_applicability</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-25 14:03:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fddb1ada8377b210354611d6feaad32a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Audience for app versionamento</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_update_name>sys_ux_applicability_fddb1ada8377b210354611d6feaad32a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-25 14:03:49</sys_updated_on>
+    </sys_ux_applicability>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Brunno">d330582b83273210354611d6feaad306</application>
+        <file_path/>
+        <instance_id>499ed964eb59e658cbdefceacad0cd7c</instance_id>
+        <instance_name>dev340222</instance_name>
+        <name>sys_ux_applicability_fddb1ada8377b210354611d6feaad32a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability"><sys_ux_applicability action="INSERT_OR_UPDATE"><active>true</active><api_name>x_1464028_brunno.Audience for app versionamento</api_name><description/><name>Audience for app versionamento</name><role_names/><roles>1330582b83273210354611d6feaad34e,1b30582b83273210354611d6feaad35d</roles><sys_class_name>sys_ux_applicability</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-25 14:03:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>fddb1ada8377b210354611d6feaad32a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Audience for app versionamento</sys_name><sys_overrides/><sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package><sys_policy/><sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope><sys_update_name>sys_ux_applicability_fddb1ada8377b210354611d6feaad32a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-25 14:03:49</sys_updated_on></sys_ux_applicability></record_update>]]></payload>
+        <payload_hash>1357462679</payload_hash>
+        <record_name>Audience for app versionamento</record_name>
+        <reverted_from/>
+        <source>5730582b83273210354611d6feaad30f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-25 14:03:49</sys_created_on>
+        <sys_id>4adb1ada8377b210354611d6feaad332</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d254f07c90000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-25 14:03:49</sys_updated_on>
+        <type>Audience</type>
+        <update_guid>06db1ada8577b210bb1c0b77afba2131</update_guid>
+        <update_guid_history>06db1ada8577b210bb1c0b77afba2131:1357462679</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-25 14:19:08</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_applicability">sys_ux_applicability</sys_db_object>
+        <sys_id>3b5fbc41dbd74767aded6f4b3166b5c9</sys_id>
+        <sys_metadata>fddb1ada8377b210354611d6feaad32a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Audience for app versionamento</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_scope_delete display_value="">2096da1b0564415cb79e60b6f1c0ac04</sys_scope_delete>
+        <sys_update_name>sys_ux_applicability_fddb1ada8377b210354611d6feaad32a</sys_update_name>
+        <sys_update_version display_value="sys_ux_applicability_fddb1ada8377b210354611d6feaad32a">4adb1ada8377b210354611d6feaad332</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-25 14:19:08</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

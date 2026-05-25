@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1bb154eb83273210354611d6feaad3e3" label="recruit_candidate" max_length="40" name="x_1464028_brunno_recruit_candidate" text_index="true" type="collection">
+        <element active="false" label="Documento" max_length="40" name="documento" type="file_attachment"/>
+        <element label="Email" max_length="200" name="email" type="string"/>
+        <element label="Telefone" max_length="40" name="telefone" type="string"/>
+        <element display="true" label="Nome" mandatory="true" max_length="200" name="nome" type="string"/>
+        <element label="Consentimento LGPD" mandatory="true" max_length="40" name="consentimento_lgpd" type="boolean"/>
+        <element choice="3" label="Preferencia de canal" mandatory="true" max_length="40" name="preferencia_de_canal" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Email" sequence="0" value="email"/>
+                <element inactive_on_update="false" label="Outros" sequence="2" value="outros"/>
+                <element inactive_on_update="false" label="Telefone" sequence="1" value="telefone"/>
+            </choice>
+        </element>
+    </element>
+</database>

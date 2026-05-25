@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">9985dd3783abb210354611d6feaad3d4</canvas>
+        <component display_value="List - Simple">2b1c080881e05dc63b917044290b233f</component>
+        <component_props>{"table":"x_1464028_brunno_recruit_candidate","fixedQuery":"","listTitle":"My Work","columns":"","query":"","groupByField":"","hideViewAll":false,"hideHighlightedValues":false,"highlightedValueConfigId":"","hideHighlightContent":false,"highlightContent":{"patterns":[],"color":""},"hideLinks":false,"wordWrap":false,"overrideWordWrapUserPref":false,"maxCharLimit":4000,"hideEmptyStateImage":false,"hidePersonalization":true,"hideDotwalk":true,"hideColumnReorder":true,"hideRowSelector":false,"hideColumnGrouping":true,"hideColumnResizing":true,"hideColumnFiltering":true,"hideColumnSorting":false,"hideHeader":false,"hideTitle":false,"hideTitleRowCount":false,"hideLastRefreshedText":false,"hideRefreshButton":false,"hideInlineEditing":true,"noDebounce":"","contextMenuActions":[]}</component_props>
+        <h>18</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 14:31:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5585dd3783abb210354611d6feaad3ef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_update_name>par_dashboard_widget_5585dd3783abb210354611d6feaad3ef</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 14:31:46</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>12</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Brunno">d330582b83273210354611d6feaad306</application>
+        <file_path/>
+        <instance_id>499ed964eb59e658cbdefceacad0cd7c</instance_id>
+        <instance_name>dev340222</instance_name>
+        <name>par_dashboard_widget_5585dd3783abb210354611d6feaad3ef</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">9985dd3783abb210354611d6feaad3d4</canvas><component display_value="List - Simple">2b1c080881e05dc63b917044290b233f</component><component_props>{"table":"x_1464028_brunno_recruit_candidate","fixedQuery":"","listTitle":"My Work","columns":"","query":"","groupByField":"","hideViewAll":false,"hideHighlightedValues":false,"highlightedValueConfigId":"","hideHighlightContent":false,"highlightContent":{"patterns":[],"color":""},"hideLinks":false,"wordWrap":false,"overrideWordWrapUserPref":false,"maxCharLimit":4000,"hideEmptyStateImage":false,"hidePersonalization":true,"hideDotwalk":true,"hideColumnReorder":true,"hideRowSelector":false,"hideColumnGrouping":true,"hideColumnResizing":true,"hideColumnFiltering":true,"hideColumnSorting":false,"hideHeader":false,"hideTitle":false,"hideTitleRowCount":false,"hideLastRefreshedText":false,"hideRefreshButton":false,"hideInlineEditing":true,"noDebounce":"","contextMenuActions":[]}</component_props><h>18</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-17 14:31:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>5585dd3783abb210354611d6feaad3ef</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package><sys_policy/><sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope><sys_update_name>par_dashboard_widget_5585dd3783abb210354611d6feaad3ef</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-17 14:31:46</sys_updated_on><visualization/><w>48</w><widget_props/><x>0</x><y>12</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>495077316</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>5730582b83273210354611d6feaad30f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 14:31:46</sys_created_on>
+        <sys_id>d985dd3783abb210354611d6feaad3f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cfc35bda10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 14:31:46</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>d585dd3753abb210fdffb04fe9d4cef1</update_guid>
+        <update_guid_history>d585dd3753abb210fdffb04fe9d4cef1:495077316</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">5d85117783abb210354611d6feaad35c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 14:31:46</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>36079ea9571247fe8f23b740ac7772d9</sys_id>
+        <sys_metadata>5585dd3783abb210354611d6feaad3ef</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_scope_delete display_value="">2096da1b0564415cb79e60b6f1c0ac04</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_5585dd3783abb210354611d6feaad3ef</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_5585dd3783abb210354611d6feaad3ef">d985dd3783abb210354611d6feaad3f2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 14:31:46</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

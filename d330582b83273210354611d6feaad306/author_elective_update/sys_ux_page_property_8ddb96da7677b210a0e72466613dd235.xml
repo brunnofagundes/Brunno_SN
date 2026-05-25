@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>Main Configuration</description>
+        <name>chrome_main</name>
+        <page display_value="">45db96da1e77b2107303dbc3deb5f048</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-25 14:03:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>8ddb96da7677b210a0e72466613dd235</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_main</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_update_name>sys_ux_page_property_8ddb96da7677b210a0e72466613dd235</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-25 14:03:46</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_1464028_brunno.45db96da1e77b2107303dbc3deb5f048.root.chrome_main</unique_name>
+        <value>{&#13;
+  "maxCachedPageCount": 5,&#13;
+  "maxActivePageCount": 3,&#13;
+  "timeLeftWarning": 15&#13;
+}</value>
+    </sys_ux_page_property>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Brunno">d330582b83273210354611d6feaad306</application>
+        <file_path/>
+        <instance_id>499ed964eb59e658cbdefceacad0cd7c</instance_id>
+        <instance_name>dev340222</instance_name>
+        <name>sys_ux_page_property_8ddb96da7677b210a0e72466613dd235</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>Main Configuration</description><name>chrome_main</name><page display_value="">45db96da1e77b2107303dbc3deb5f048</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-25 14:03:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>8ddb96da7677b210a0e72466613dd235</sys_id><sys_mod_count>0</sys_mod_count><sys_name>chrome_main</sys_name><sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package><sys_policy/><sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope><sys_update_name>sys_ux_page_property_8ddb96da7677b210a0e72466613dd235</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-25 14:03:46</sys_updated_on><type>json</type><unique_name>x_1464028_brunno.45db96da1e77b2107303dbc3deb5f048.root.chrome_main</unique_name><value>{&#13;
+  "maxCachedPageCount": 5,&#13;
+  "maxActivePageCount": 3,&#13;
+  "timeLeftWarning": 15&#13;
+}</value></sys_ux_page_property></record_update>]]></payload>
+        <payload_hash>637899953</payload_hash>
+        <record_name>chrome_main</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-25 14:19:09</sys_created_on>
+        <sys_id>ea5f9ad283b7b210354611d6feaad3c9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d255d11d40000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-25 14:19:09</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>aa5f9ad2c3b7b210348c8cb706a800c9</update_guid>
+        <update_guid_history>aa5f9ad2c3b7b210348c8cb706a800c9:637899953</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-25 14:19:09</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>3e9756ea8f2d44c2bfc090e5ae2751a4</sys_id>
+        <sys_metadata>8ddb96da7677b210a0e72466613dd235</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_main</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_scope_delete display_value="">2096da1b0564415cb79e60b6f1c0ac04</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_8ddb96da7677b210a0e72466613dd235</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_8ddb96da7677b210a0e72466613dd235">ea5f9ad283b7b210354611d6feaad3c9</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-25 14:19:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

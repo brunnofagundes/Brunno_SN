@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c90a5ad68377b210354611d6feaad3a7" label="versionamento" max_length="40" name="x_1464028_brunno_versionamento" text_index="true" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" type="string"/>
+        <element label="Alterado por" max_length="32" name="alterado_por" reference="sys_user" type="reference"/>
+        <element label="Tipo de sistema" max_length="40" name="tipo_de_sistema" type="string"/>
+        <element label="Sigla" max_length="40" name="sigla" type="string"/>
+        <element label="Nome do sistema" max_length="40" name="nome_do_sistema" type="string"/>
+        <element label="Publico alvo" max_length="40" name="publico_alvo" type="string"/>
+        <element label="Versionamento" max_length="40" name="versionamento" type="string"/>
+        <element label="Aprovado por" max_length="32" name="aprovado_por" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="alterado_por"/>
+        </index>
+        <index name="index2">
+            <element name="aprovado_por"/>
+        </index>
+    </element>
+</database>

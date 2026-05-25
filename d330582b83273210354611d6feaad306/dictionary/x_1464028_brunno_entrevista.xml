@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ee18583d8337f610354611d6feaad340" label="Entrevista" max_length="40" name="x_1464028_brunno_entrevista" type="collection">
+        <element label="candidato" max_length="32" name="candidato" reference="x_1464028_brunno_recruit_candidate" type="reference"/>
+        <index name="index">
+            <element name="candidato"/>
+        </index>
+    </element>
+</database>

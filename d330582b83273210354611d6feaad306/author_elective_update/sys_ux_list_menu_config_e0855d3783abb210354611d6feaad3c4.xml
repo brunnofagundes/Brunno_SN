@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_list_menu_config">
+    <sys_ux_list_menu_config action="DELETE">
+        <active>true</active>
+        <description/>
+        <name>Brunno_menu_config</name>
+        <sys_class_name>sys_ux_list_menu_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 14:31:42</sys_created_on>
+        <sys_id>e0855d3783abb210354611d6feaad3c4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Brunno_menu_config</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_update_name>sys_ux_list_menu_config_e0855d3783abb210354611d6feaad3c4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 14:31:42</sys_updated_on>
+    </sys_ux_list_menu_config>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Brunno">d330582b83273210354611d6feaad306</application>
+        <file_path/>
+        <instance_id>499ed964eb59e658cbdefceacad0cd7c</instance_id>
+        <instance_name>dev340222</instance_name>
+        <name>sys_ux_list_menu_config_e0855d3783abb210354611d6feaad3c4</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_list_menu_config"><sys_ux_list_menu_config action="INSERT_OR_UPDATE"><active>true</active><description/><name>Brunno_menu_config</name><sys_class_name>sys_ux_list_menu_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-17 14:31:42</sys_created_on><sys_id>e0855d3783abb210354611d6feaad3c4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Brunno_menu_config</sys_name><sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package><sys_policy/><sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope><sys_update_name>sys_ux_list_menu_config_e0855d3783abb210354611d6feaad3c4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-17 14:31:42</sys_updated_on></sys_ux_list_menu_config></record_update>]]></payload>
+        <payload_hash>-946508945</payload_hash>
+        <record_name>Brunno_menu_config</record_name>
+        <reverted_from/>
+        <source>5730582b83273210354611d6feaad30f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 14:31:42</sys_created_on>
+        <sys_id>60855d3783abb210354611d6feaad3c8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cfc35afd60000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 14:31:42</sys_updated_on>
+        <type>UX List Menu Configuration</type>
+        <update_guid>2c855d37b3abb2106f428ad4f50ff9c6</update_guid>
+        <update_guid_history>2c855d37b3abb2106f428ad4f50ff9c6:-946508945</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-06 12:18:11</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_list_menu_config">sys_ux_list_menu_config</sys_db_object>
+        <sys_id>13aaf27fdeeb4c10bea14bf70043d900</sys_id>
+        <sys_metadata>e0855d3783abb210354611d6feaad3c4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Brunno_menu_config</sys_name>
+        <sys_package display_value="Brunno" source="x_1464028_brunno">d330582b83273210354611d6feaad306</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Brunno">d330582b83273210354611d6feaad306</sys_scope>
+        <sys_scope_delete display_value="">2096da1b0564415cb79e60b6f1c0ac04</sys_scope_delete>
+        <sys_update_name>sys_ux_list_menu_config_e0855d3783abb210354611d6feaad3c4</sys_update_name>
+        <sys_update_version display_value="sys_ux_list_menu_config_e0855d3783abb210354611d6feaad3c4">60855d3783abb210354611d6feaad3c8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-06 12:18:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
